@@ -6,6 +6,10 @@ x620_platform_files := \
     system/etc/bluetooth/bt_did.conf \
     system/etc/bluetooth/bt_stack.conf \
     system/etc/clatd.conf \
+    system/lib/libaudiopolicymanager.so \
+    system/lib/libccci_util.so \
+    system/lib/libcurl.so \
+    system/lib/libgralloc_extra.so \
     system/lib/libm.so \
     system/lib/libtinyalsa.so \
     system/lib/libtinycompress.so \
@@ -13,9 +17,16 @@ x620_platform_files := \
     system/lib64/libOpenSLES.so \
     system/lib64/libaudiopolicymanager.so \
     system/lib64/libcamera_metadata.so \
+    system/lib64/libccci_util.so \
+    system/lib64/libcurl.so \
+    system/lib64/libgralloc_extra.so \
     system/lib64/liblogwrap.so \
     system/lib64/libtinyalsa.so \
-    system/usr/keylayout/AVRCP.kl
+    system/usr/keylayout/AVRCP.kl \
+    system/vendor/lib/mediadrm/libdrmclearkeyplugin.so \
+    system/vendor/lib/mediadrm/libmockdrmcryptoplugin.so \
+    system/vendor/lib64/mediadrm/libdrmclearkeyplugin.so \
+    system/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 
 PRODUCT_COPY_FILES += $(filter-out $(addprefix %:,$(x620_platform_files)), \
     $(call find-copy-subdir-files,*,vendor/leeco/le_x620/system,system))
