@@ -4,6 +4,11 @@ PRODUCT_PACKAGES += libdpframework libion_mtk
 # Runtime dependencies of the copied Mali and display prebuilts.
 PRODUCT_PACKAGES += libutilscallstack libmtk_gralloc_compat
 
+# The HIDL Keymaster adapter loads the original Trustonic HAL from /vendor.
+PRODUCT_COPY_FILES += \
+    vendor/leeco/le_x620/system/lib64/hw/keystore.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/keystore.mt6797.so \
+    vendor/leeco/le_x620/system/lib64/libMcClient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMcClient.so
+
 # These files are installed by Android 11 or by the modules in Android.mk.
 x620_module_files := \
     system/bin/netd \
