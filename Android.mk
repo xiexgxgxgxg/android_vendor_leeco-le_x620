@@ -101,7 +101,7 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := libvp8dec_sa.ca7
 LOCAL_SRC_FILES_32 := system/vendor/lib/libvp8dec_sa.ca7.so
 LOCAL_MULTILIB := 32
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_SHARED_LIBRARIES)
+LOCAL_MODULE_PATH_32 := $(TARGET_OUT_VENDOR)/lib
 LOCAL_SHARED_LIBRARIES := libc.bootstrap libcutils liblog libvcodec_oal libstdc++
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
@@ -111,7 +111,7 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := libvc1dec_sa.ca7
 LOCAL_SRC_FILES_32 := system/vendor/lib/libvc1dec_sa.ca7.so
 LOCAL_MULTILIB := 32
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_SHARED_LIBRARIES)
+LOCAL_MODULE_PATH_32 := $(TARGET_OUT_VENDOR)/lib
 LOCAL_SHARED_LIBRARIES := libc.bootstrap libcutils liblog libvcodec_oal libvcodec_utility libstdc++
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
