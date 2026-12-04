@@ -49,6 +49,8 @@ include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := libpq_prot
+# Preserve the load segment offsets in the patched vendor binary.
+LOCAL_STRIP_MODULE := false
 LOCAL_SRC_FILES_32 := system/lib/libpq_prot.so
 LOCAL_SRC_FILES_64 := system/lib64/libpq_prot.so
 LOCAL_MULTILIB := both
@@ -60,6 +62,8 @@ include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := libpqservice
+# Preserve the load segment offsets in the patched vendor binary.
+LOCAL_STRIP_MODULE := false
 LOCAL_SRC_FILES_32 := system/lib/libpqservice.so
 LOCAL_SRC_FILES_64 := system/lib64/libpqservice.so
 LOCAL_MULTILIB := both
