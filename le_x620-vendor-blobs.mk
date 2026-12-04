@@ -9,6 +9,9 @@ PRODUCT_COPY_FILES += \
     vendor/leeco/le_x620/system/lib64/hw/keystore.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/keystore.mt6797.so \
     vendor/leeco/le_x620/system/lib64/libMcClient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMcClient.so
 
+# The vendor IR service loads the stock MT6797 module.
+PRODUCT_COPY_FILES += vendor/leeco/le_x620/system/lib64/hw/consumerir.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/consumerir.mt6797.so
+
 # These files are installed by Android 11 or by the modules in Android.mk.
 x620_module_files := \
     system/bin/netd \
