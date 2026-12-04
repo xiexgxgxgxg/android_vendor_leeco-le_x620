@@ -1,6 +1,9 @@
 # Install the MediaTek prebuilts through their Android.mk modules.
 PRODUCT_PACKAGES += libdpframework libion_mtk
 
+# The 32-bit and 64-bit Mali EGL drivers require the Android 11 CallStack library.
+PRODUCT_PACKAGES += libutilscallstack
+
 # These files are installed by Android 11 or by the modules in Android.mk.
 x620_module_files := \
     system/bin/netd \
