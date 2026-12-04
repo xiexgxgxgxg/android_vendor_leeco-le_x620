@@ -2,7 +2,7 @@
 PRODUCT_PACKAGES += libdpframework libion_mtk
 
 # Runtime dependencies of the copied Mali and display prebuilts.
-PRODUCT_PACKAGES += libutilscallstack libmtk_gralloc_compat
+PRODUCT_PACKAGES += libutilscallstack libmtk_gralloc_compat libmtk_region_compat
 
 # The HIDL Keymaster adapter loads the original Trustonic HAL from /vendor.
 PRODUCT_COPY_FILES += \
