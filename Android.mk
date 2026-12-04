@@ -54,7 +54,7 @@ LOCAL_STRIP_MODULE := false
 LOCAL_SRC_FILES_32 := system/lib/libpq_prot.so
 LOCAL_SRC_FILES_64 := system/lib64/libpq_prot.so
 LOCAL_MULTILIB := both
-LOCAL_SHARED_LIBRARIES := liblog libmtk_symbols libutils libcutils libc++ libc.bootstrap
+LOCAL_SHARED_LIBRARIES := liblog libmtk_xlog libutils libcutils libc++ libc.bootstrap
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
 include $(BUILD_PREBUILT)
@@ -66,7 +66,7 @@ LOCAL_STRIP_MODULE := false
 LOCAL_SRC_FILES_32 := system/lib/libpqservice.so
 LOCAL_SRC_FILES_64 := system/lib64/libpqservice.so
 LOCAL_MULTILIB := both
-LOCAL_SHARED_LIBRARIES := libmtk_symbols libutils libcutils libbinder libpq_prot libc++ libc.bootstrap
+LOCAL_SHARED_LIBRARIES := libmtk_xlog libutils libcutils libbinder libpq_prot libc++ libc.bootstrap
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
 include $(BUILD_PREBUILT)
