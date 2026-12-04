@@ -4,6 +4,7 @@ ifeq ($(TARGET_DEVICE),le_x620)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := libion_mtk
+LOCAL_SHARED_LIBRARIES := libion liblog libc++
 LOCAL_SRC_FILES_64 := system/lib64/libion_mtk.so
 LOCAL_SRC_FILES_32 := system/lib/libion_mtk.so
 LOCAL_MULTILIB := both
