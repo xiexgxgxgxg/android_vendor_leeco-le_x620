@@ -25,7 +25,6 @@ x620_module_files := \
     system/etc/clatd.conf \
     system/lib/libaudiopolicymanager.so \
     system/lib/libbwc.so \
-    system/lib/libccci_util.so \
     system/lib/libcurl.so \
     system/lib/libdpframework.so \
     system/lib/libgralloc_extra.so \
@@ -46,7 +45,6 @@ x620_module_files := \
     system/lib64/libaudiopolicymanager.so \
     system/lib64/libbwc.so \
     system/lib64/libcamera_metadata.so \
-    system/lib64/libccci_util.so \
     system/lib64/libcurl.so \
     system/lib64/libdpframework.so \
     system/lib64/libgralloc_extra.so \
