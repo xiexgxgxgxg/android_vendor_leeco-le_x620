@@ -113,7 +113,7 @@ Only the three quirks included above are recognized at this point:
             <Feature name="adaptive-playback"/>
             <Limit name="concurrent-instances" max="16" />
         </MediaCodec>
-        <MediaCodec name="OMX.MTK.VIDEO.DECODER.AVC" type="video/avc" >
+        <MediaCodec name="OMX.MTK.VIDEO.DECODER.AVC" type="video/avc" rank="0" >
             <Limit name="size" min="64x64" max="1920x1088" />
             <Quirk name="wants-NAL-fragments" />
             <Quirk name="requires-allocate-on-input-ports" />
@@ -192,7 +192,7 @@ Only the three quirks included above are recognized at this point:
             <Quirk name="requires-allocate-on-output-ports" />
             <Limit name="concurrent-instances" max="16" />
         </MediaCodec>
-        <MediaCodec name="OMX.MTK.VIDEO.ENCODER.AVC" type="video/avc" >
+        <MediaCodec name="OMX.MTK.VIDEO.ENCODER.AVC" type="video/avc" rank="0" >
             <Limit name="size" min="128x96" max="1920x1080" />
             <Limit name="alignment" value="16x16" />
             <Limit name="block-size" value="16x16" />
