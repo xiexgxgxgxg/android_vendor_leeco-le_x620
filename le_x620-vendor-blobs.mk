@@ -9,7 +9,10 @@ PRODUCT_COPY_FILES += \
     vendor/leeco/le_x620/system/lib64/hw/keystore.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/keystore.mt6797.so \
     vendor/leeco/le_x620/system/lib64/libMcClient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMcClient.so
 
-# The vendor IR service loads the stock MT6797 module.
+# Restrict the EUI plug-in loader to its matching legacy ABI.
+PRODUCT_COPY_FILES += vendor/leeco/le_x620/system/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/x620/mediadrm/libwvdrmengine.so
+
+# Retain the stock IR fallback for older device trees.
 PRODUCT_COPY_FILES += vendor/leeco/le_x620/system/lib64/hw/consumerir.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/consumerir.mt6797.so
 
 # The vendor lights service loads the stock MT6797 module.
@@ -60,6 +63,7 @@ x620_module_files := \
     system/usr/keylayout/AVRCP.kl \
     system/vendor/lib/libvc1dec_sa.ca7.so \
     system/vendor/lib/libvp8dec_sa.ca7.so \
+    system/vendor/lib/mediadrm/libwvdrmengine.so \
     system/vendor/lib/mediadrm/libdrmclearkeyplugin.so \
     system/vendor/lib/mediadrm/libmockdrmcryptoplugin.so \
     system/vendor/lib64/mediadrm/libdrmclearkeyplugin.so \
