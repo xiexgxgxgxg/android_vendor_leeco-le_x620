@@ -49,7 +49,7 @@
       <Param name="hp_impedance_enable" value="1"/>
       <Param name="hp_impedance_default_idx" value="1"/>
       <Param name="hp_impedance_threshold_list" value="24,48,96,192,512"/>
-      <Param name="hp_impedance_compensate_list" value="3,0,-3,-6,-9"/>
+      <Param name="hp_impedance_compensate_list" value="3,0,0,0,0"/>
     </ParamUnit>
     <ParamUnit param_id="1">
       <Param name="step_per_db" value="4"/>
@@ -93,7 +93,7 @@
       <Param name="hp_impedance_enable" value="1"/>
       <Param name="hp_impedance_default_idx" value="1"/>
       <Param name="hp_impedance_threshold_list" value="24,48,96,192,512"/>
-      <Param name="hp_impedance_compensate_list" value="3,0,-3,-6,-9"/>
+      <Param name="hp_impedance_compensate_list" value="3,0,0,0,0"/>
     </ParamUnit>
     <ParamUnit param_id="2">
       <Param name="step_per_db" value="4"/>
@@ -137,7 +137,7 @@
       <Param name="hp_impedance_enable" value="1"/>
       <Param name="hp_impedance_default_idx" value="1"/>
       <Param name="hp_impedance_threshold_list" value="24,48,96,192,512"/>
-      <Param name="hp_impedance_compensate_list" value="3,0,-3,-6,-9"/>
+      <Param name="hp_impedance_compensate_list" value="3,0,0,0,0"/>
     </ParamUnit>
     <ParamUnit param_id="3">
       <Param name="step_per_db" value="4"/>
@@ -181,7 +181,7 @@
       <Param name="hp_impedance_enable" value="1"/>
       <Param name="hp_impedance_default_idx" value="1"/>
       <Param name="hp_impedance_threshold_list" value="24,48,96,192,512"/>
-      <Param name="hp_impedance_compensate_list" value="3,0,-3,-6,-9"/>
+      <Param name="hp_impedance_compensate_list" value="3,0,0,0,0"/>
     </ParamUnit>
   </ParamUnitPool>
 </AudioParam>
